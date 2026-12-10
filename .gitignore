@@ -1,0 +1,56 @@
+# Private planning documents contain real financial records and source paths.
+/.scratch/
+
+# Local credentials and machine-specific configuration.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+/.aws/
+/.codex/
+/.agents/
+.DS_Store
+
+# Financial records, imports, source statements, screenshots, and backups.
+/data/
+/private/
+/local/
+/imports/
+/exports/
+/statements/
+/attachments/
+/screenshots/
+/backups/
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.pdf
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.bak
+*.backup
+*.zip
+*.tar
+*.tar.gz
+*.log
+
+# Generated application files.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+coverage/
