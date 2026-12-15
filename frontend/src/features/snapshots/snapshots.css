@@ -1,0 +1,42 @@
+.snapshots .page-header {
+  align-items: flex-start;
+}
+.snapshot-notice {
+  border-left: 3px solid #9bac87;
+  background: #eef2e9;
+  padding: 16px 20px;
+  color: #50634f;
+  line-height: 1.7;
+  font-size: 12px;
+  margin: 0 0 24px;
+}
+.snapshot-hint {
+  font-size: 12px;
+  color: #72816f;
+  line-height: 1.7;
+}
+.snapshot-row {
+  border-top: 1px solid #e4eadf;
+  margin-top: 22px;
+  padding-bottom: 16px;
+}
+.snapshots td {
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.snapshots .details dd {
+  overflow-wrap: anywhere;
+}
+
+.snapshot-amount-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 20px;
+  align-items: end;
+  margin-bottom: 18px;
+}
+.snapshot-revision {
+  padding: 20px 26px 0;
+  font-size: 13px;
+  font-weight: 600;
+}

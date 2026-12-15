@@ -1,0 +1,1 @@
+"""Local securities journal."""

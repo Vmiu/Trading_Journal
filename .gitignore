@@ -22,6 +22,7 @@ secrets.json
 /exports/
 /statements/
 /attachments/
+/files/
 /screenshots/
 /backups/
 *.csv
@@ -54,3 +55,10 @@ node_modules/
 dist/
 build/
 coverage/
+
+# Browser test artifacts can contain entered financial data.
+test-results/
+playwright-report/
+
+# Private durable originals when a custom data directory is the project root.
+/sources/

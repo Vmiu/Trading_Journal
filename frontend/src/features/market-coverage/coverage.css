@@ -1,0 +1,30 @@
+.coverage-report article {
+  border: 1px solid var(--border, #c8cdd2);
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin: 1.25rem 0;
+  background: var(--surface, #fff);
+}
+.coverage-report p {
+  overflow-wrap: anywhere;
+}
+.coverage-report details {
+  margin: 0.7rem 0;
+}
+.coverage-report summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.coverage-report .coverage-gap {
+  border-left: 3px solid #bc8125;
+  padding: 0.5rem 1rem;
+  margin: 1rem 0;
+}
+.coverage-report form {
+  display: grid;
+  gap: 0.7rem;
+  max-width: 48rem;
+}
+.coverage-report textarea {
+  min-height: 5rem;
+}

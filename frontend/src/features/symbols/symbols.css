@@ -1,0 +1,97 @@
+.symbol-catalogue {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+}
+.symbol-catalogue a {
+  border: 1px solid #dfe6dc;
+  border-radius: 10px;
+  padding: 18px;
+  display: grid;
+  gap: 6px;
+  text-decoration: none;
+}
+.symbol-catalogue span,
+.symbol-catalogue small {
+  color: #70806c;
+}
+.symbol-position,
+.symbol-cycle,
+.symbol-sale,
+.symbol-market {
+  background: #f6f9f7;
+  border: 1px solid #dfe6dc;
+  border-radius: 10px;
+  padding: 18px;
+  margin: 22px 0;
+}
+.cycle-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+.cycle-list article {
+  border: 1px solid #dfe6dc;
+  border-radius: 9px;
+  padding: 16px;
+}
+.cycle-list .badge {
+  margin-left: 12px;
+}
+.symbol-review {
+  padding: 8px 0;
+}
+.symbol-review .review-content dd {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.symbol-review .review-attachment img {
+  display: block;
+  max-width: 100%;
+  max-height: 480px;
+  margin-top: 12px;
+}
+.symbol-review-disclosure {
+  border-top: 1px solid #dfe6dc;
+  padding: 16px 0;
+}
+.symbol-review-disclosure summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.symbol-review .review-content {
+  margin: 12px 0;
+}
+.symbol-review .review-content dt {
+  color: #70806c;
+  margin-top: 12px;
+}
+.symbol-review .review-content dd {
+  margin: 4px 0 0;
+}
+
+.symbols-feature > .panel {
+  padding: 24px;
+}
+.symbols-feature .section-heading {
+  padding: 0 0 18px;
+}
+.symbols-feature .panel-note {
+  background: transparent;
+  border: 0;
+  padding: 10px 0 18px;
+  color: #61766a;
+}
+.symbols-feature > .panel > h2 {
+  margin-bottom: 20px;
+}
+.symbols-feature .form-grid {
+  margin-bottom: 18px;
+}
+.symbols-feature a {
+  color: #24634c;
+  text-underline-offset: 3px;
+}
+.symbols-feature td {
+  overflow-wrap: anywhere;
+}

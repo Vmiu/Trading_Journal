@@ -1,0 +1,73 @@
+.income-charges .income-totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 26px;
+}
+.income-charges .income-totals span {
+  display: block;
+  font-size: 12px;
+  color: #70806c;
+}
+.income-charges .income-totals strong {
+  display: block;
+  margin-top: 12px;
+  font-size: 28px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.income-charges textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  border: 1px solid #d9e1d4;
+  border-radius: 5px;
+  padding: 11px 12px;
+  font: inherit;
+  color: #253f2e;
+  resize: vertical;
+}
+.income-charges .source-evidence {
+  padding: 0 26px 24px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.income-charges .source-evidence h3 {
+  font-size: 12px;
+  font-weight: 600;
+}
+.income-charges .source-evidence p {
+  white-space: pre-wrap;
+  color: #70806c;
+}
+.income-charges .show-deleted {
+  padding: 16px 26px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.income-charges .show-deleted input {
+  width: auto;
+  min-height: auto;
+  margin: 0;
+}
+.income-charges .record-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.income-charges .record-version {
+  border-top: 1px solid #dfe6dc;
+}
+.income-charges .version-heading {
+  padding: 12px 26px;
+  font-size: 12px;
+}
+.income-charges .version-heading h3 {
+  font-size: 14px;
+  font-weight: 500;
+}
+.income-charges time {
+  font-size: 11px;
+  color: #70806c;
+}

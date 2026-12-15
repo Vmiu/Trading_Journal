@@ -1,0 +1,15 @@
+# Opening Position facts and estimates
+
+Opening Position stores an observation date, proxy unit price, independent price-source date and source/basis text. An optional actual acquisition date remains null when unknown. No BUY execution is fabricated. Generic entry is available in both currency workspaces; no private starting holdings are seeded.
+
+The existing FIFO projection consumes these sources alongside BUY lots. Every lot/match carries source_kind, source_id, estimated and actual_acquisition_date; non-BUY sources have no buy_execution_id. Positions retain an estimate label while estimated quantity remains. A sale consuming any estimated quantity is one estimated sample. The sale-result filter removes the entire sale and its proceeds, cost and P&L from the visible totals.
+
+Corrections append immutable revisions with a stable opening ID, reason and UTC recorded-at timestamp. The source security is fixed. Both original and current facts are browser visible. Replaying the shared projection validates corrections transactionally; a correction that would oversell is rejected until the later reconciliation workflow supports saving anomalies. Actual acquisition cannot follow observation. Existing BUY facts are untouched.
+
+## Browser evidence
+
+The approved seam is the complete application. The interrupted implementer's reported initial RED was missing Opening positions navigation; this resumed implementer independently observed the existing mixed-sale flow GREEN. Correction RED failed at the absent Correct opening button; after the versioned correction implementation it passed. The remaining-cost slice RED failed because the position lacked an Estimated label, then passed after projected reliability was displayed.
+
+Synthetic browser scenarios verify a mixed opening/real-buy sale, one whole estimated sample and totals/filter, unknown versus observed acquisition dates, persistence across service restart, stable opening IDs, original/current revision evidence, recomputation after a quantity/price correction, unchanged real-buy settlement, fractional quantities, and rejected chronology preserving correction input without an extra saved revision. An additional public browser check verifies USD isolation, opening correction failure/retry with retained input, exact two-version history after retry, and persistence after restart while all external hosts are blocked; the existing implementation passed without additional product changes. Initial standalone TypeScript/build plus all 16 browser flows passed before integration of independent features. After merging independent income/charge and snapshot features, TypeScript/build plus 26 browser flows passed. The final 27-flow rerun including the additional resilience scenario is recorded in the local ticket handoff.
+
+Screenshots generated only under ignored test-results cover the correction form, saved fact, revision history and expanded mixed-sale FIFO details. No financial source records, personal paths, screenshots or runtime databases are tracked. The generic flow does not establish real-data migration acceptance.
