@@ -1,0 +1,63 @@
+.daily-candles {
+  border-block: 1px solid var(--line, #d5dfd9);
+  margin-block: 24px;
+  padding-block: 20px;
+}
+.daily-candles p {
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.daily-candles details {
+  margin-block: 14px;
+}
+.daily-candles summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.daily-candles form {
+  padding-block: 14px;
+}
+.candle-scroll {
+  overflow-x: auto;
+  margin-block: 20px;
+  border: 1px solid #d5dfd9;
+  background: #fbfdfa;
+}
+.candle-scroll svg {
+  display: block;
+  font-size: 12px;
+}
+.candle-scroll g[role="button"] {
+  cursor: pointer;
+}
+.candle-scroll g[role="button"]:focus {
+  outline: 2px solid #974b24;
+}
+.candle-up {
+  fill: #287866;
+  stroke: #287866;
+}
+.candle-down {
+  fill: #b65b43;
+  stroke: #b65b43;
+}
+.execution-days {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.execution-days article {
+  padding: 12px 16px;
+  margin-block: 8px;
+  border-left: 3px solid #1d6258;
+  background: #f4f8f3;
+}
+.daily-audit th,
+.daily-audit td {
+  white-space: nowrap;
+}
+.daily-audit th:last-child,
+.daily-audit td:last-child {
+  white-space: normal;
+  min-width: 300px;
+}

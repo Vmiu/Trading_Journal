@@ -1,0 +1,40 @@
+.ipos textarea {
+  display: block;
+  width: 100%;
+  min-height: 84px;
+  margin-top: 6px;
+  border: 1px solid #d9e1d4;
+  border-radius: 5px;
+  padding: 11px 12px;
+  font: inherit;
+  color: #253f2e;
+  resize: vertical;
+}
+.ipos textarea:focus {
+  outline: 2px solid #a7c7a0;
+  outline-offset: 1px;
+}
+.ipos input[type="checkbox"] {
+  display: inline-block;
+  width: auto;
+  min-height: auto;
+  margin-right: 8px;
+}
+.ipos td:last-child button {
+  margin: 3px 6px 3px 0;
+}
+.ipos .panel > p,
+.ipos .panel > h2,
+.ipos article > p,
+.ipos article > h3 {
+  margin: 20px 26px;
+}
+.ipos .panel .section-heading h2 {
+  margin: 0;
+}
+.ipos article {
+  border-top: 1px solid #dfe6dc;
+}
+.ipos .details dd {
+  white-space: pre-wrap;
+}

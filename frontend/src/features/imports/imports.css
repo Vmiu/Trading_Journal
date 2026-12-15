@@ -1,0 +1,55 @@
+.historical-intake .import-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 100%;
+}
+.historical-intake label {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0.5rem 0;
+  max-width: 48rem;
+}
+.historical-intake label:has(input[type="checkbox"]) {
+  display: flex;
+  gap: 0.6rem;
+  align-items: center;
+}
+.import-counts {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.import-counts div {
+  background: #f0f4f9;
+  padding: 0.5rem 0.8rem;
+  border-radius: 0.4rem;
+}
+.historical-intake pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 0.83rem;
+  background: #f5f7fa;
+  padding: 0.8rem;
+}
+.historical-intake code,
+.historical-intake small {
+  overflow-wrap: anywhere;
+}
+.import-record {
+  border: 1px solid #d5deea;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 0.5rem;
+}
+.import-gap {
+  color: #714600;
+  background: #fff6dc;
+  padding: 0.6rem;
+}
+.historical-intake table td {
+  max-width: 28rem;
+  overflow-wrap: anywhere;
+}
+.historical-intake .table-scroll {
+  overflow-x: auto;
+}

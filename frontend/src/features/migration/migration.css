@@ -1,0 +1,62 @@
+.migration {
+  max-width: 1200px;
+}
+.migration label {
+  display: grid;
+  gap: 0.4rem;
+  margin: 1rem 0;
+}
+.migration fieldset {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--border, #d8dee8);
+  border-radius: 8px;
+}
+.migration .attestation {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7rem;
+}
+.migration .attestation input {
+  width: auto;
+  margin-top: 0.3rem;
+}
+.migration code {
+  overflow-wrap: anywhere;
+  font-size: 0.8rem;
+}
+.migration .control-table {
+  overflow: auto;
+  max-height: 620px;
+  border: 1px solid #d8dee8;
+}
+.migration table {
+  width: 100%;
+  table-layout: fixed;
+}
+.migration th,
+.migration td {
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.migration th {
+  width: 25%;
+}
+.migration pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 0.8rem;
+}
+.migration .audit {
+  max-height: 500px;
+  overflow: auto;
+  background: #f5f7fa;
+  padding: 1rem;
+}
+.migration details {
+  margin: 1rem 0;
+}
+.migration summary {
+  cursor: pointer;
+  font-weight: 600;
+}

@@ -1,0 +1,166 @@
+.valuation-date {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin: 22px 0;
+}
+.valuation-date label {
+  min-width: 180px;
+}
+.valuation-date p {
+  max-width: 640px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #758475;
+}
+.valuation-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.valuation-metric {
+  padding: 20px;
+  border: 1px solid #dce5d8;
+  background: #fff;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+.valuation-metric h2 {
+  font-size: 12px;
+  font-weight: 500;
+  margin: 0 0 16px;
+  color: #617362;
+}
+.valuation-metric > strong {
+  display: block;
+  font-size: 24px;
+  letter-spacing: -0.8px;
+}
+.valuation-metric p {
+  font-size: 11px;
+  color: #667964;
+}
+.valuation-metric ul {
+  font-size: 10px;
+  color: #826d48;
+  padding-left: 14px;
+  line-height: 1.6;
+}
+.valuation-warning {
+  border-left: 3px solid #b89a53;
+  background: #faf4e4;
+  padding: 14px 18px;
+  font-size: 12px;
+}
+.valuations td {
+  vertical-align: top;
+  padding: 20px 16px;
+}
+.valuations td.numeric {
+  white-space: nowrap;
+}
+.valuations .price-select {
+  width: 250px;
+  margin-top: 18px;
+}
+.valuations .price-select select {
+  font-size: 11px;
+}
+.valuation-suspended {
+  color: #9a452f;
+  max-width: 280px;
+}
+.valuation-empty {
+  padding: 18px 26px;
+  color: #7b8975;
+}
+.distribution-list,
+.observation-history {
+  padding: 8px 26px 24px;
+}
+.distribution-list p {
+  color: #826d48;
+  font-size: 11px;
+}
+.distribution-item {
+  display: grid;
+  grid-template-columns: 100px 1fr 90px 120px;
+  align-items: center;
+  gap: 18px;
+  font-size: 12px;
+  padding: 12px 0;
+}
+.distribution-item > strong,
+.distribution-item > span:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.distribution-track {
+  background: #edf1e8;
+  height: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.distribution-track > span {
+  display: block;
+  background: #619779;
+  height: 100%;
+  border-radius: 8px;
+}
+.observation-history details {
+  border-top: 1px solid #edf1e8;
+  padding: 15px 0;
+  font-size: 12px;
+}
+.observation-history summary {
+  cursor: pointer;
+}
+.observation-history dl {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 12px;
+  color: #74816d;
+}
+.observation-history dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1100px) {
+  .valuation-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.quote-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+.quote-item {
+  border: 1px solid var(--border, #d8dfdc);
+  border-radius: 10px;
+  padding: 18px;
+  overflow-wrap: anywhere;
+}
+.quote-item p {
+  margin: 8px 0;
+}
+.quote-item details {
+  font-size: 0.85rem;
+  margin-bottom: 10px;
+}
+.quote-closes > p {
+  padding-inline: 20px;
+}
+.quote-confirm {
+  display: flex;
+  align-items: start;
+  gap: 8px;
+  margin: 14px 0;
+}
+.quote-confirm input {
+  width: auto;
+  min-height: auto;
+}
